@@ -1,6 +1,6 @@
 # Viktor Cessan
 
-I help product and technology organizations of 50 to 500 people become more profitable by increasing revenue, lowering operating costs and speeding up delivery. I advise CTOs and CPOs on [software economics](https://www.viktorcessan.com/the-economics-of-software-teams/), product operating models and portfolio management, and work hands-on with their managers and teams. I'm based in Stockholm, on site there, hybrid in Sweden and remote anywhere.
+I help product and technology organizations of 50 to 500 people become more profitable by increasing revenue, lowering operating costs and increasing the speed of discovery and delivery. I advise CTOs and CPOs on [software economics](https://www.viktorcessan.com/the-economics-of-software-teams/), product operating models and portfolio management, and work hands-on with their managers and teams. I'm based in Stockholm, and take on on-site assignments there, I work hybrid in Sweden, and remote globally.
 
 Where to start reading:
 
