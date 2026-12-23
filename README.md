@@ -1,6 +1,6 @@
 # Viktor Cessan
 
-I am a product and organization advisor in Stockholm. I help product and technology companies, usually with 50 to 500 people, expand, change direction or scale down, and become more profitable by increasing revenue, lowering operating costs and speeding up discovery and delivery.
+I am a product and organization advisor in Stockholm. I help product and technology companies, usually with 50 to 500 people, expand, change direction or scale down, and become more profitable, and work with management and teams to  increase revenue, reduce operating costs and speed up discovery and delivery.
 
 In most of my assignments I work in two roles in parallel. I advise CTOs, CPOs, and other management positions on [software economics](https://www.viktorcessan.com/the-economics-of-software-teams/), strategy, structure and priorities, and I embed in an operational role where the change actually happens. I work on-site in Stockholm, hybrid in Sweden and remotely anywhere in the world.
 
